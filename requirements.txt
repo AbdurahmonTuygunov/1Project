@@ -1,0 +1,8 @@
+yt-dlp
+google-generativeai
+Pillow
+tiktok-uploader
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+python-dotenv
